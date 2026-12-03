@@ -1,0 +1,13 @@
+interface:
+  display_name: "QA Failure Triage"
+  short_description: "Забирает CI-артефакты и объясняет падения"
+  default_prompt: "Используй $qa-failure-triage: сам забери результаты последнего GitHub Actions run, JUnit и Allure и объясни причину падения."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "github"
+      description: "Read GitHub Actions runs, jobs, logs, and artifacts"
+      transport: "streamable_http"
+      url: "https://api.githubcopilot.com/mcp/"
+policy:
+  allow_implicit_invocation: true

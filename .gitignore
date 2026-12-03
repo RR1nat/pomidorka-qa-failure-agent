@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+test-results/
+allure-results/
+playwright-results/
+*.zip
